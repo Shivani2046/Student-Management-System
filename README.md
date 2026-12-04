@@ -81,7 +81,7 @@ The project currently includes 8 automated tests covering student operations and
 
 ## Author
 
-Shivani
+Shivani Mahurkar
 
 ## Application Screenshots
 
