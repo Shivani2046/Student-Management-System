@@ -38,3 +38,12 @@ def delete_student(roll_no):
             return
 
     print("Student not found!")
+    
+    # Search student by roll number
+def search_student(roll_no):
+    for student in students:
+        if student["roll_no"] == roll_no:
+            print("Student found:", student)
+            return
+
+    print("Student not found!")
