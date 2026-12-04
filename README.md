@@ -82,3 +82,14 @@ The project currently includes 8 automated tests covering student operations and
 ## Author
 
 Shivani
+
+## Application Screenshots
+
+### 1. Main Menu
+![Main Menu](ScreenShots/Main%20menu.png)
+
+### 2. Student Records
+![Student Records](ScreenShots/Student%20Records.png)
+
+### 3. Attendance Records
+![Attendance Records](ScreenShots/Attendance-Records.png)
