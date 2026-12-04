@@ -1,1 +1,1 @@
-Developer 1: Updated project documentation.
+Developer 2: Updated README from cloned copy.
